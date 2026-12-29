@@ -1,0 +1,15 @@
+{
+  "name": "gh-search-skill",
+  "owner": {
+    "name": "agrublev",
+    "url": "https://github.com/agrublev"
+  },
+  "description": "A Claude Code skill that searches GitHub for popular repos and saves them as a Markdown table.",
+  "plugins": [
+    {
+      "name": "gh-search",
+      "source": "./gh-search",
+      "description": "Search GitHub for popular repos by keyword and save a Markdown table sorted by stars."
+    }
+  ]
+}

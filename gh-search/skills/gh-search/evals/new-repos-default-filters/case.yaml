@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: new-repos-default-filters
+expected_outcome: |
+  A Markdown table of e2e testing repos is saved and shown: more than 200 stars each, all created in the last year, sorted by stars, at most 30 rows. The reply names the filters used and the saved file.

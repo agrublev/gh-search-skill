@@ -1,0 +1,11 @@
+{
+  "name": "gh-search",
+  "displayName": "GitHub Repo Search",
+  "version": "1.0.0",
+  "description": "Search GitHub for popular repos by keyword and save a Markdown table (repo link, stars, description) sorted by stars.",
+  "author": { "name": "agrublev", "url": "https://github.com/agrublev" },
+  "homepage": "https://github.com/agrublev/gh-search-skill",
+  "repository": "https://github.com/agrublev/gh-search-skill",
+  "license": "MIT",
+  "keywords": ["github", "search", "repositories", "stars", "markdown"]
+}

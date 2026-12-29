@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: established-all-time
+expected_outcome: |
+  A Markdown table of React state management repos is saved and shown, with no cut by age, so long-standing libraries such as zustand and mobx are in it. Sorted by stars, at most 30 rows. The reply names the filters used and the saved file.

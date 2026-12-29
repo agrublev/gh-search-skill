@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: custom-stars-and-date
+expected_outcome: |
+  A Markdown table of MCP server repos is saved: more than 1000 stars each, all created on or after 2025-06-01, sorted by stars, at most 30 rows. The reply names the filters used and the saved file.
